@@ -9,6 +9,7 @@
   <a href="https://abhiccb-oss.github.io/marks-tracker/"><b>📊 Marks Tracker Live</b></a> •
   <a href="https://getsidekick.vercel.app"><b>⛓️ Sidekick Live</b></a> •
   <a href="https://www.figma.com/make/qTAxrVh1GYN2C8aELAzSlp/UI-Fixes-for-Rail-One-App?t=DSXs9Wru8SV9nPjR-20&fullscreen=1"><b>🎨 RailOne Figma</b></a> •
+  <a href="https://www.linkedin.com/in/abhishek-singh-ba0b48391"><b>💼 LinkedIn</b></a> •
   <a href="mailto:abhiccb@gmail.com"><b>✉️ Email</b></a>
 </p>
 
